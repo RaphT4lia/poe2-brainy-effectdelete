@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Solution>
+	<Configurations>
+		<BuildType Name="Debug"/>
+		<BuildType Name="Release"/>
+		<BuildType Name="MinSizeRel"/>
+		<BuildType Name="RelWithDebInfo"/>
+		<Platform Name="x64"/>
+	</Configurations>
+	<Project Path="ALL_BUILD.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="1707ff0e-2566-3eb1-8e41-d5561cbedc17" DefaultStartup="true">
+		<BuildDependency Project="SkillEffectF9Demo.vcxproj"/>
+		<BuildDependency Project="SkillEffectFilter.vcxproj"/>
+		<BuildDependency Project="SkillEffectFilterExample.vcxproj"/>
+		<BuildDependency Project="SkillEffectFilterTests.vcxproj"/>
+		<BuildDependency Project="SkillEffectVisualIntegration.vcxproj"/>
+		<BuildDependency Project="V5CatalogBuilder.vcxproj"/>
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="INSTALL.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="65482e34-9de2-39fa-b13b-3b0f50a1a643">
+		<BuildDependency Project="ALL_BUILD.vcxproj"/>
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<Build Solution="Debug|*" Project="false"/>
+		<Build Solution="Release|*" Project="false"/>
+		<Build Solution="MinSizeRel|*" Project="false"/>
+		<Build Solution="RelWithDebInfo|*" Project="false"/>
+	</Project>
+	<Project Path="RUN_TESTS.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="d6678d42-6fff-3aaf-9b56-90dd354d7cbf">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<Build Solution="Debug|*" Project="false"/>
+		<Build Solution="Release|*" Project="false"/>
+		<Build Solution="MinSizeRel|*" Project="false"/>
+		<Build Solution="RelWithDebInfo|*" Project="false"/>
+	</Project>
+	<Project Path="SkillEffectF9Demo.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="d996e59a-40de-3d2a-9af5-418f369a25ce">
+		<BuildDependency Project="SkillEffectFilter.vcxproj"/>
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="SkillEffectFilter.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="6f881509-6e3b-3681-9fa8-20fb83459f9f">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="SkillEffectFilterExample.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="f04a41f8-cd37-3344-b366-647f8305bc92">
+		<BuildDependency Project="SkillEffectFilter.vcxproj"/>
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="SkillEffectFilterTests.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="3bea63dd-b1c7-3890-8e0c-d82dd5b925c8">
+		<BuildDependency Project="SkillEffectFilter.vcxproj"/>
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="SkillEffectVisualIntegration.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="d24ac606-3eaa-3137-a353-98af83aa4e9c">
+		<BuildDependency Project="SkillEffectFilter.vcxproj"/>
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="V5CatalogBuilder.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="40454eae-bbdc-3ca4-95d2-e5c50b42110e">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="ZERO_CHECK.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="c5136abd-3203-3674-abf4-8cafd81521bd"/>
+</Solution>

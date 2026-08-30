@@ -1,0 +1,10 @@
+^C:\USERS\JUNRA\DESKTOP\LOCAL-AI-H1R8S\SEND-20260829T182419Z-1-001\CUSTOMER_HANDOFF_SKILL_EFFECT_FILTER\VERIFY_BUILD\CMAKEFILES\FA4EEAB4396FA464A09669623E46ACD1\GENERATE.STAMP.RULE
+setlocal
+C:\Users\Junra\mingw64-sdk\mingw64\bin\cmake.exe -SC:/Users/Junra/Desktop/Local-AI-H1R8S/send-20260829T182419Z-1-001/CUSTOMER_HANDOFF_SKILL_EFFECT_FILTER/source -BC:/Users/Junra/Desktop/Local-AI-H1R8S/send-20260829T182419Z-1-001/CUSTOMER_HANDOFF_SKILL_EFFECT_FILTER/verify_build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Junra/Desktop/Local-AI-H1R8S/send-20260829T182419Z-1-001/CUSTOMER_HANDOFF_SKILL_EFFECT_FILTER/verify_build/SkillEffectFilterSdk.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

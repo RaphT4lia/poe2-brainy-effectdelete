@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\Junra\Desktop\Local-AI-H1R8S\send-20260829T182419Z-1-001\CUSTOMER_HANDOFF_SKILL_EFFECT_FILTER\source\examples\VisualIntegrationHarness.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Junra\Desktop\Local-AI-H1R8S\send-20260829T182419Z-1-001\CUSTOMER_HANDOFF_SKILL_EFFECT_FILTER\source\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{11C345C8-7DB2-3CDE-B98C-489D9DCAF377}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
